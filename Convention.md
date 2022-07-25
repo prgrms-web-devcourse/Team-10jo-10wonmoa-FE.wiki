@@ -58,9 +58,7 @@ test: ~ 테스트 추가 / 변경
 - feature -> (배포) main
 
 ## 👊 PR Title Conventions
-```
 - `feature/{issue-number} {desc}`
-```
 
 ## 👶 Code
 

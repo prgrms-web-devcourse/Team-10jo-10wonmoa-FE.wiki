@@ -5,7 +5,7 @@
 ### 파일명
 
 - 파일명은 기본적으로 PascalCase로 작성한다.
-- style은 컴포넌트 파일과 함께 작성한다.(emotionJS)
+- style은 컴포넌트 파일과 함께 작성한다.(emotion)
 
 ### 변수명
 
@@ -56,6 +56,11 @@ test: ~ 테스트 추가 / 변경
 - `feature/{issue-number}` : 기능 구현 branch
 - `fix/{issue-number}` : 버그 수정 branch
 - feature -> (배포) main
+
+## 👊 PR Title Conventions
+```
+- `feature/{issue-number} {desc}`
+```
 
 ## 👶 Code
 

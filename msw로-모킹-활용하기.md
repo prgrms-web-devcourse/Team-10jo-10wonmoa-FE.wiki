@@ -1,15 +1,15 @@
 # 모킹 작성하는 방법
 
 
-1. /src/mocks/handlers/ 폴더에 핸들러 파일 생성
+1. `/src/mocks/handlers/` 폴더에 핸들러 파일 생성
 
-- /users -> Users.ts
-- /incomes/{incomId} -> Incomes.ts
+예시)
+
+- API URL : /users -> Users.ts 파일 생성
+- API URL : /incomes/{incomId} -> Incomes.ts 파일 생성
 
 
-2. API에 맞게 명세를 한다.
-
-다음 명세를 확인
+2. API에 맞게 명세
 
 - url
 - http method

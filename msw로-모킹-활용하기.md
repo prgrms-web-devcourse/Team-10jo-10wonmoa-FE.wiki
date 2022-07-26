@@ -1,7 +1,15 @@
-# 모킹 작성하는 방법
+# 목차
+1. 모킹 전략
+2. 모킹 작성하는 방법
+3. 모킹 사용하는 방법
 
 
-1. `/src/mocks/handlers/` 폴더에 핸들러 파일 생성
+## 모킹 전략
+- 모든 API에 대해서 모킹하지 않는다. 필요한 API에 대해서만 모킹한다
+- TODO: access, refresh 토큰 관련 
+
+## 모킹 작성하는 방법
+1. `/src/mocks/handlers/`폴더에 내가 모킹하고자하는 API의 핸들러 파일 생성
 
 예시)
 
@@ -22,18 +30,20 @@
 
 ```js
 
-// 수입등록을 위한 배열
+// 수입등록을 위한 배열 (임시 DB라고 생각하면 됨)
 const incomes = []
-let id = 1
 
-rest.post('/incomes' (req, res, ctx) => {
-
-  incomes.push(req.body);
-
-
+rest.post('/incomes' async (req, res, ctx) => {
+  incomes.push(await req.json());
   return res(
     ctx.status(200),
-    ctx.json({ id: id })
+    ctx.json({ id: incomes.length })
   );
 }),
 ```
+
+
+## 3. 모킹 사용하는 방법
+
+- 로컬환경에서 백엔드 API가 나오기 전까지 모킹 사용
+- API가 나오면 모킹대신 테스트 DB API 요청

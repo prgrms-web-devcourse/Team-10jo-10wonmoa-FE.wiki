@@ -32,8 +32,8 @@
 - Issue 내용은 Todo-List 형식으로 작성한다.
 - Issue 단위는 기능 단위로 작성한다.
 - Issue 명
-    - feat / Issue 명
-    - fix / Issue 명
+    - feat/Issue 명
+    - fix/Issue 명
 
 ## 👊 Commit Message Conventions
 

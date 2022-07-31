@@ -27,6 +27,10 @@
 - 이후 각 컴포넌트마다 해당하는 스타일을 `emotion/styled-components` 로 정의
 - 스토리북을 통해 컴포넌트 구현 및 테스트 진행
 
+### 이벤트 핸들러 네이밍
+- props는 on~
+- 함수이름은 handle~
+
 ## 🙄 Issue Conventions
 
 - Issue 내용은 Todo-List 형식으로 작성한다.
